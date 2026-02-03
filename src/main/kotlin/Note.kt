@@ -1,0 +1,1 @@
+class Note(override val name: String, override val onSelect: () -> Unit, var content: String): MenuElement
